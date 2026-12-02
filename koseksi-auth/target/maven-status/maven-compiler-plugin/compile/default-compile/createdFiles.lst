@@ -1,0 +1,8 @@
+com\koseksi\commons\auth\domain\User$UserBuilder.class
+com\koseksi\commons\auth\filters\JwtFilter.class
+com\koseksi\commons\auth\domain\User.class
+com\koseksi\commons\auth\repository\UserRepository.class
+com\koseksi\commons\auth\config\auto\AuthAutoConfiguration.class
+com\koseksi\commons\auth\service\CustomUserDetailsService.class
+com\koseksi\commons\auth\jwt\JwtUtilityService.class
+com\koseksi\commons\auth\config\SecurityConfig.class
