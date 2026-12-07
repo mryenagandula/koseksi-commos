@@ -10,7 +10,7 @@ import io.jsonwebtoken.SignatureAlgorithm;
 @Service
 public class JwtUtilityService{
 	
-	private final String SECRET = "mySecretKey";
+	private final String SECRET = "Mf4CXVdr7e2sttReV57SHBylKRl66fjmNuQ6TvBg999";
 	
 	public String generateToken(String username) {
         return Jwts.builder()
