@@ -107,7 +107,9 @@ public class SecurityConfig {
 	                new AntPathRequestMatcher("/user-login/**"),
 	                new AntPathRequestMatcher("/swagger-ui/**"),
 	                new AntPathRequestMatcher("/v3/api-docs/**"),
-	                new AntPathRequestMatcher("/webjars/**")
+	                new AntPathRequestMatcher("/webjars/**"),
+	                new AntPathRequestMatcher("/users/register/**"),
+                    new AntPathRequestMatcher("/users/login/**")
 	            ).permitAll()
 
 	            .anyRequest().authenticated()
